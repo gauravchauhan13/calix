@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 108" width="320" height="108" fill="none">
+  <rect x="8" y="14" width="80" height="80" rx="18" fill="#14171C" />
+  <g transform="translate(8,14) scale(0.74074)">
+    <path d="M 73.8 34.2 A 28 28 0 1 0 73.8 73.8"
+          stroke="#F4F6F9"
+          stroke-width="11"
+          stroke-linecap="round" />
+    <rect x="48" y="45" width="18" height="18" rx="4.5" fill="#9BA6B5" />
+  </g>
+  <text x="108" y="67"
+        fill="#14171C"
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="44"
+        font-weight="600"
+        letter-spacing="-0.5">Calix</text>
+</svg>
